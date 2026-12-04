@@ -179,3 +179,12 @@ This project is distributed under the MIT License. See the [LICENSE](LICENSE) fi
 ---
 
 **Author:** Ayon Roy
+
+## API Documentation
+
+The project includes generated Java API reference documentation.
+
+To regenerate it, run:
+
+```bash
+mvn clean javadoc:javadoc
